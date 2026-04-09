@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Rusty Dagger",
+    "type": "weapon",
+    "rarity": "Common",
+    "stat_bonus": {"atk": 2},
+    "weight": 1,
+    "description": "A worn blade that's seen better days."
+  },
+  {
+    "name": "Leather Armor",
+    "type": "armor",
+    "rarity": "Common",
+    "stat_bonus": {"def_": 3},
+    "weight": 2,
+    "description": "Basic protection from light attacks."
+  },
+  {
+    "name": "Health Potion",
+    "type": "potion",
+    "rarity": "Common",
+    "stat_bonus": {"hp": 25},
+    "weight": 1,
+    "description": "Restores 25 HP when consumed."
+  },
+  {
+    "name": "Steel Sword",
+    "type": "weapon",
+    "rarity": "Uncommon",
+    "stat_bonus": {"atk": 5},
+    "weight": 2,
+    "description": "A well-crafted blade of tempered steel."
+  },
+  {
+    "name": "Chainmail",
+    "type": "armor",
+    "rarity": "Uncommon",
+    "stat_bonus": {"def_": 6},
+    "weight": 3,
+    "description": "Interlocking metal rings provide solid defense."
+  },
+  {
+    "name": "Greater Health Potion",
+    "type": "potion",
+    "rarity": "Uncommon",
+    "stat_bonus": {"hp": 50},
+    "weight": 1,
+    "description": "Restores 50 HP when consumed."
+  },
+  {
+    "name": "Enchanted Blade",
+    "type": "weapon",
+    "rarity": "Rare",
+    "stat_bonus": {"atk": 8},
+    "weight": 2,
+    "description": "A magical sword that glows with arcane energy."
+  },
+  {
+    "name": "Dragon Scale Armor",
+    "type": "armor",
+    "rarity": "Rare",
+    "stat_bonus": {"def_": 10},
+    "weight": 3,
+    "description": "Armor crafted from the scales of a lesser dragon."
+  },
+  {
+    "name": "Superior Health Potion",
+    "type": "potion",
+    "rarity": "Rare",
+    "stat_bonus": {"hp": 75},
+    "weight": 1,
+    "description": "Restores 75 HP when consumed."
+  },
+  {
+    "name": "Excalibur",
+    "type": "weapon",
+    "rarity": "Legendary",
+    "stat_bonus": {"atk": 15},
+    "weight": 2,
+    "description": "The legendary sword of kings, imbued with divine power."
+  },
+  {
+    "name": "Aegis Shield",
+    "type": "armor",
+    "rarity": "Legendary",
+    "stat_bonus": {"def_": 18},
+    "weight": 3,
+    "description": "The mythical shield that has turned aside the mightiest blows."
+  },
+  {
+    "name": "Elixir of Life",
+    "type": "potion",
+    "rarity": "Legendary",
+    "stat_bonus": {"hp": 100},
+    "weight": 1,
+    "description": "Fully restores health and removes all ailments."
+  }
+]

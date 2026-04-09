@@ -1,0 +1,32 @@
+{
+  "entrance": [
+    "You stand at the entrance of an ancient dungeon. Moss-covered stone walls stretch before you, and the air is thick with the scent of decay and forgotten magic.",
+    "The dungeon entrance looms before you, its massive archway carved with warnings in a language long forgotten. Torches flicker weakly along the walls.",
+    "A cold draft emanates from the dungeon entrance. The stone threshold is worn smooth by countless adventurers who came before you, few of whom returned."
+  ],
+  "combat": [
+    "You enter a chamber littered with bones and rusted weapons. The walls are scarred with claw marks, and something stirs in the shadows.",
+    "This room reeks of violence. Blood stains the floor, and weapons are scattered about. You sense you are not alone here.",
+    "The chamber echoes with distant growls. Crude pictographs on the walls depict battles between heroes and monsters. Your hand moves to your weapon."
+  ],
+  "treasure": [
+    "You discover a hidden alcove filled with glittering treasure! Gold coins, precious gems, and mysterious artifacts lie scattered about.",
+    "An ancient chest sits in the center of the room, its lock rusted but intact. Around it, piles of gold and magical items gleam in the torchlight.",
+    "Fortune smiles upon you! This chamber is a dragon's hoard, filled with treasures beyond your wildest dreams."
+  ],
+  "rest": [
+    "You find a peaceful sanctuary. A clear spring bubbles from the wall, and soft moss provides a comfortable resting place. You feel your strength returning.",
+    "This room is untouched by the dungeon's corruption. Sunlight filters through a crack in the ceiling, and the air is fresh. You can rest here safely.",
+    "An ancient shrine radiates calming energy. Healing magic lingers in the air, mending your wounds and restoring your spirit."
+  ],
+  "boss": [
+    "The massive chamber before you pulses with malevolent energy. At its center, the Dragon Overlord awaits, its eyes burning with ancient hatred.",
+    "You enter the throne room of darkness. The Dragon Overlord rises from its treasure hoard, scales glinting like obsidian, flames dancing in its maw.",
+    "The final chamber. Lightning crackles across the vaulted ceiling as the Dragon Overlord spreads its wings, ready to defend its domain to the death."
+  ],
+  "exit": [
+    "Sunlight streams through an opening ahead! The exit to the dungeon is before you. Freedom and glory await.",
+    "You see the way out of this cursed place. Fresh air and the sounds of the outside world call to you. You have triumphed!",
+    "The dungeon's exit portal shimmers with magical energy. Beyond it lies the surface world, where tales of your heroism will be sung for generations."
+  ]
+}

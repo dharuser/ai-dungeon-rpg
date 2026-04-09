@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Goblin",
+    "hp": 30,
+    "atk": 8,
+    "def_": 3,
+    "spd": 12,
+    "description": "A small, green-skinned creature with sharp teeth and beady eyes.",
+    "boss_type": false,
+    "loot_type": "common"
+  },
+  {
+    "name": "Skeleton",
+    "hp": 35,
+    "atk": 10,
+    "def_": 5,
+    "spd": 8,
+    "description": "Animated bones held together by dark magic, wielding a rusty sword.",
+    "boss_type": false,
+    "loot_type": "common"
+  },
+  {
+    "name": "Orc",
+    "hp": 50,
+    "atk": 14,
+    "def_": 7,
+    "spd": 9,
+    "description": "A brutish warrior with green skin and massive muscles.",
+    "boss_type": false,
+    "loot_type": "uncommon"
+  },
+  {
+    "name": "Dark Elf",
+    "hp": 40,
+    "atk": 16,
+    "def_": 6,
+    "spd": 15,
+    "description": "A shadowy figure with piercing purple eyes and deadly agility.",
+    "boss_type": false,
+    "loot_type": "uncommon"
+  },
+  {
+    "name": "Shadow Wraith",
+    "hp": 45,
+    "atk": 18,
+    "def_": 4,
+    "spd": 14,
+    "description": "A ghostly apparition that drains the life force of its victims.",
+    "boss_type": false,
+    "loot_type": "rare"
+  },
+  {
+    "name": "Dragon Overlord",
+    "hp": 150,
+    "atk": 25,
+    "def_": 15,
+    "spd": 12,
+    "description": "An ancient dragon with scales like obsidian and flames that burn with unholy power.",
+    "boss_type": true,
+    "loot_type": "legendary"
+  }
+]
